@@ -1,0 +1,46 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Achievement progress must be between 0 and 100." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De voortgang van een prestatie moet tussen 0 en 100 liggen."
+          }
+        }
+      }
+    },
+    "Game Center leaderboard %@ was not found." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center-klassement %@ is niet gevonden."
+          }
+        }
+      }
+    },
+    "The local player is not authenticated with Game Center." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De lokale speler is niet aangemeld bij Game Center."
+          }
+        }
+      }
+    },
+    "The number of top players must be between 1 and 50." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het aantal topspelers moet tussen 1 en 50 liggen."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}

@@ -34,10 +34,14 @@ public enum GameCenterKit {
         /// A human-readable description suitable for displaying to a player.
         public var errorDescription: String? {
             switch self {
-            case .notAuthenticated: "The local player is not authenticated with Game Center."
-            case .leaderboardNotFound(let identifier): "Game Center leaderboard \(identifier) was not found."
-            case .invalidPlayerCount: "The number of top players must be between 1 and 50."
-            case .invalidAchievementPercent: "Achievement progress must be between 0 and 100."
+            case .notAuthenticated:
+                String(localized: "The local player is not authenticated with Game Center.", bundle: .module)
+            case .leaderboardNotFound(let identifier):
+                String(localized: "Game Center leaderboard \(identifier) was not found.", bundle: .module)
+            case .invalidPlayerCount:
+                String(localized: "The number of top players must be between 1 and 50.", bundle: .module)
+            case .invalidAchievementPercent:
+                String(localized: "Achievement progress must be between 0 and 100.", bundle: .module)
             }
         }
     }
