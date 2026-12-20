@@ -1,0 +1,6 @@
+"Achievement progress must be between 0 and 100." = "Achievement progress must be between 0 and 100.";
+"Done" = "Done";
+"Game Center leaderboard %@ was not found." = "Game Center leaderboard %@ was not found.";
+"Sign in to Game Center to view your leaderboards and achievements." = "Sign in to Game Center to view your leaderboards and achievements.";
+"The local player is not authenticated with Game Center." = "The local player is not authenticated with Game Center.";
+"The number of top players must be between 1 and 50." = "The number of top players must be between 1 and 50.";

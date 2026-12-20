@@ -1,0 +1,6 @@
+"Achievement progress must be between 0 and 100." = "De voortgang van een prestatie moet tussen 0 en 100 liggen.";
+"Done" = "Gereed";
+"Game Center leaderboard %@ was not found." = "Game Center-klassement %@ is niet gevonden.";
+"Sign in to Game Center to view your leaderboards and achievements." = "Meld je aan bij Game Center om je klassementen en prestaties te bekijken.";
+"The local player is not authenticated with Game Center." = "De lokale speler is niet aangemeld bij Game Center.";
+"The number of top players must be between 1 and 50." = "Het aantal topspelers moet tussen 1 en 50 liggen.";
